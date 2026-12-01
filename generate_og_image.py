@@ -31,7 +31,7 @@ CATEGORIES = [
     ("2  FIBC Bulk Bags", "Standard, food-grade, new energy, export, hazardous chemicals"),
     ("3  Blow-Molded Drums", "Chemical, food-grade, hazardous chemicals"),
 ]
-FOOTER = "www.xitaoyqh.com"
+FOOTER = "www.xitaoqyh.com"
 
 WHITE = "#ffffff"
 PALE_GREEN = "#b8ead8"

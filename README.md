@@ -22,7 +22,7 @@ vercel-site/
 1. 把本目录推送到你的 GitHub / GitLab / Bitbucket 仓库。
 2. 登录 [vercel.com](https://vercel.com)，点 **Add New → Project**，导入该仓库。
 3. Framework Preset 选 **Other**，Build Command 和 Output Directory 留空，直接点 **Deploy**。
-4. 部署完成后得到 `https://xxx.vercel.app` 的地址，再到 **Settings → Domains** 添加正式域名 `www.xitaoyqh.com` 并配置 DNS。
+4. 部署完成后得到 `https://xxx.vercel.app` 的地址，再到 **Settings → Domains** 添加正式域名 `www.xitaoqyh.com` 并配置 DNS。
 
 ### 方式二：Vercel CLI
 
@@ -42,7 +42,7 @@ vercel --prod
 | --- | --- |
 | `你的网站名称` | 你的真实品牌 / 站点名 |
 | `一句话价值主张` | 一句能说清网站价值的话 |
-| ~~`your-site.vercel.app`~~ | **已填好**：正式域名 `www.xitaoyqh.com`（无需再改） |
+| ~~`your-site.vercel.app`~~ | **已填好**：正式域名 `www.xitaoqyh.com`（无需再改） |
 | ~~`hello@example.com`~~ | **已填好**：`xitaoqyh@gmail.com`（无需再改） |
 | `关键词1, 关键词2...` | 真实的目标关键词 |
 | 正文中的段落 | 你自己的实际内容 |
@@ -51,7 +51,7 @@ vercel --prod
 
 ## 绑定自定义域名
 
-Vercel 项目 → **Settings → Domains** → 添加 `www.xitaoyqh.com`，按提示在域名服务商处配置 DNS 记录（通常是 CNAME 指向 `cname.vercel-dns.com`，或 A 记录指向 `76.76.21.21`，以 Vercel 页面提示为准）。
+Vercel 项目 → **Settings → Domains** → 添加 `www.xitaoqyh.com`，按提示在域名服务商处配置 DNS 记录（通常是 CNAME 指向 `cname.vercel-dns.com`，或 A 记录指向 `76.76.21.21`，以 Vercel 页面提示为准）。
 
 `index.html` 中的 `og:url`、`og:image`、`canonical`、JSON-LD 以及封面图底部文字已经填好该域名，无需再改；绑定生效后直接验证即可。
 
