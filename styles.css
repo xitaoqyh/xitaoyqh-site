@@ -169,6 +169,8 @@ h3 { margin: 0 0 8px; font-size: 18px; }
 }
 
 .card {
+  display: flex;
+  flex-direction: column;
   padding: 28px;
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -176,6 +178,28 @@ h3 { margin: 0 0 8px; font-size: 18px; }
 }
 
 .card p { margin: 0; color: var(--text-muted); font-size: 15px; }
+
+.card-badge {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 22px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+}
+
+.card-badge::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  vertical-align: middle;
+}
 
 .card-icon {
   width: 40px;
