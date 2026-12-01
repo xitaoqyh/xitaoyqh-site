@@ -1,0 +1,14 @@
+# Allow Facebook / Meta crawlers to fetch this site for link previews
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.xitaoqyh.com/sitemap.xml
